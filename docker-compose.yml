@@ -1,8 +1,0 @@
-version: "3.8"
-services:
-  web:
-    build:
-      context: ./web
-      dockerfile: Dockerfile
-    ports:
-      - 1099:80 # map port 80 on host to port 80 on container
