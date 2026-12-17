@@ -7,7 +7,7 @@ priority: now
 waiting_on: ""
 repeat: ""
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [task, portfolio]
 ---
 # Task: Portfolio refresh
@@ -30,3 +30,4 @@ tags: [task, portfolio]
 
 ## Log
 - 2026-12-16: Rewrote the page on branch `refresh-2026`; checked it rendered at desktop and phone widths, light and dark.
+- 2026-12-17: Alex asked to remove anything about job-search projects from the site; removed the "Agentic job pipeline" item from AI orchestration in practice (the only mention) and the PR description's reference to it.
