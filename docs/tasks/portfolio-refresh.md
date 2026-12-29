@@ -1,13 +1,13 @@
 ---
 type: task
-status: active
-owner: alex
-next: "Review and merge the portfolio refresh PR (branch refresh-2026), checking the preview first"
-priority: now
-waiting_on: ""
+status: waiting
+owner: ai
+next: "Add the Daily Roar and Itinerary Generator demo links back"
+priority: someday
+waiting_on: "those two demos being hosted again"
 repeat: ""
 created: 2026-12-16
-updated: 2026-12-17
+updated: 2026-12-29
 tags: [task, portfolio]
 ---
 # Task: Portfolio refresh
@@ -21,7 +21,7 @@ tags: [task, portfolio]
 - [x] Projects alternate image sides automatically, so Rocky Games has its image on the right.
 - [x] Replace the "For Dummies" movie review screenshot with the redesigned app; add the installer and Power Platform diagrams; link movie review to `movie-review-sentiment`.
 - [x] Drop Bootstrap, jQuery, Font Awesome and the Docker files (the site is on Cloudflare Pages now).
-- [ ] Alex reviews the preview and merges.
+- [x] Alex reviews the preview and merges.
 - [ ] Add the Daily Roar and Itinerary Generator demo links back once those demos are hosted again.
 
 ## Decisions
@@ -31,3 +31,4 @@ tags: [task, portfolio]
 ## Log
 - 2026-12-16: Rewrote the page on branch `refresh-2026`; checked it rendered at desktop and phone widths, light and dark.
 - 2026-12-17: Alex asked to remove anything about job-search projects from the site; removed the "Agentic job pipeline" item from AI orchestration in practice (the only mention) and the PR description's reference to it.
+- 2026-12-29: Alex asked for the AI work at AMS on the site; added it, and corrected the work locations (current AMS job remote, both ID Care jobs hybrid). The refresh PR was merged on 2026-12-17.
